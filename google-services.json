@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1029834339450",
+    "project_id": "lectlive-score",
+    "storage_bucket": "lectlive-score.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1029834339450:android:d850d72f78e9a61708b7c3",
+        "android_client_info": {
+          "package_name": "com.lectlive.score"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1029834339450-6tpgbsq3g84q85iurr4jjhitlegou3sp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL6bWdfZwrrrg01AJhUqKzpVlcdOhJlcg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1029834339450-6tpgbsq3g84q85iurr4jjhitlegou3sp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

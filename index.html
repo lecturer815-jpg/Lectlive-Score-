@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101b32">
+  <title>Lectlive Score</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">L</span><span>LECTLIVE <small>SCORE</small></span></div>
+    <span class="live-pill"><i></i> FOOTBALL</span>
+  </header>
+  <main>
+    <section class="welcome">
+      <p class="eyebrow">YOUR FOOTBALL CENTRE</p>
+      <h1>Every league.<br><em>Every moment.</em></h1>
+      <p>Results, fixtures, match insights and football news in one place.</p>
+      <div class="notification-box">
+        <div><strong>Match &amp; news alerts</strong><p id="notificationStatus">Turn on notifications to receive football updates.</p></div>
+        <button class="primary" id="enableNotificationsBtn">Enable alerts</button>
+      </div>
+    </section>
+
+    <nav class="tabs" aria-label="Sections">
+      <button class="tab active" data-target="results">Results</button>
+      <button class="tab" data-target="insights">Insights</button>
+      <button class="tab" data-target="news">News</button>
+    </nav>
+
+    <section id="results" class="panel">
+      <div class="section-heading"><div><p class="eyebrow">THE FINAL WHISTLE</p><h2>Recent results</h2></div><span class="free-tag">FREE</span></div>
+      <div class="notice">Demo scores are shown until a verified live-score data provider is connected.</div>
+      <article class="match-card">
+        <div class="league">ENGLISH PREMIER LEAGUE · DEMO</div>
+        <div class="teams"><span>North London FC</span><strong>2 – 1</strong><span>River City FC</span></div>
+        <div class="match-status">Full time · Sample match</div>
+      </article>
+      <article class="match-card">
+        <div class="league">SPANISH LA LIGA · DEMO</div>
+        <div class="teams"><span>Capital Athletic</span><strong>1 – 1</strong><span>Coastal United</span></div>
+        <div class="match-status">Full time · Sample match</div>
+      </article>
+      <p class="small-note">League coverage planned: Premier League, La Liga, Serie A, Bundesliga, Ligue 1, UEFA competitions and other major leagues.</p>
+    </section>
+
+    <section id="insights" class="panel hidden">
+      <div class="section-heading"><div><p class="eyebrow">UNDERSTAND THE GAME</p><h2>Match insights</h2></div><span class="free-tag">FREE</span></div>
+      <div class="news-card"><span class="news-label">EDITORIAL</span><h3>How to read a match</h3><p>Explore team form, tactics, player roles and match statistics. Editorial explainers will appear here when the content service is connected.</p></div>
+      <p class="small-note">Insights are for learning about football and are not betting tips or guarantees of match outcomes.</p>
+    </section>
+
+    <section id="news" class="panel hidden">
+      <div class="section-heading"><div><p class="eyebrow">THE LATEST</p><h2>Football news</h2></div><span class="free-tag">FREE</span></div>
+      <div class="news-card"><span class="news-label">WELCOME</span><h3>Welcome to Lectlive Score</h3><p>Football headlines and editor-published updates will appear here once the news service is connected.</p></div>
+    </section>
+  </main>
+  <footer><span>© 2026 Lectlive Score</span><span>Built for football fans</span></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
